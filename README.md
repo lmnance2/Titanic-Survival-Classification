@@ -1,0 +1,1 @@
+This code predicts whether or not a member of the titanic survived or not based on a variety of factors including sex, passenger rank, age, and many others. This model uses scikit learn, pandas, matplotlib, and more to incorporate logistic regression to solve this problem.
